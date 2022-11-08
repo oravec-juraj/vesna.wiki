@@ -13,6 +13,7 @@ The Smart Team brings intelligence into the smart eco greenhouse device. The mai
 ***
 
 ### Contents
+* [About Smart Team](https://github.com/oravec-juraj/vesna/wiki/Smart-Team-Winter-2022)
 * [1 On/off control](https://github.com/jozef1v/SmartTeam/wiki/1-On-off-control)
 * [2 Review control code](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code)
 * [2.1 Errors](https://github.com/jozef1v/SmartTeam/wiki/2.1-Errors)
