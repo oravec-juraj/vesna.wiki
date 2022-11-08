@@ -1,0 +1,89 @@
+All MATLAB scripts are revived to be transparent and more efficient. Controllers and actuators are made as external functions in the separates M-files. Variables used in files are in a section named [List of variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables). 
+
+***
+
+### Contents
+* [1 On/off control](https://github.com/jozef1v/SmartTeam/wiki/1-On-off-control)
+* [2 Review control code](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code)
+* [2.1 Errors](https://github.com/jozef1v/SmartTeam/wiki/2.1-Errors)
+* [2.2 Arduino API Cloud](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud)
+* [3 SmartSensor based on the neural network](https://github.com/jozef1v/SmartTeam/wiki/3-SmartSensor-based-on-the-neural-network)
+* [4 Documentation](https://github.com/jozef1v/SmartTeam/wiki/4-Documentation)
+* [List of variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables)
+
+***
+# VESNA_CONTROL
+
+> !!! When interrupting the control script, it is necessary to call
+>      the function terminator.m. Turns off actuators in Vesna. This
+>      prevention of damage to the greenhouse must be done manually. !!!
+
+Vesna intelligent greenhouse control script. M-file provides comprehensive management of several measured [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#vesna_control) of the system, including diagnostics of problems, detection of emerging anomalies, or providing support to the user.
+
+ Variables control in the code is decentralized. Each controlled variable (temperature, humidity, lighting), including door position detection and greenhouse ventilation, is based on external functions, creating individual control sections of Vesna. They download (measured) data from the Arduino API Cloud, where the values of control output are subsequently sent. In the event of a malfunction, the user is informed by e-mail, while programm tries to solve the emerged problem.
+### List of used functions
+*   load_data         - load data from Arduino API Cloud - control inputs,
+                       control outputs, setpoints, limits...
+*   doorM             - detect the opening of the door - sends a command
+                       to turn off Vesna.
+*   lightM            - check whether sufficient lighting of the greenhouse
+                       is ensured depending on the day/night mode.
+*   heatM             - temperature control in the greenhouse using a PID
+                       controller.
+*   humidM            - humidity control in the greenhouse using an on/off
+                       controller.
+*   fanM              - temperature & ventilation control in the greenhouse
+                       using an on/off controller.
+*   send_data         - send data to Arduino API Cloud - control inputs,
+                       door position.
+*   anomalies         - detect the emergence of an unexpected situation -
+                       anomaly & inform the user.
+
+
+# Door
+
+Vesna greenhouse door position detection file includes [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#door). DoorM file consists of a function that provides the command 'skip' to turn off the control in the greenhouse as an output parameter. It requires an input parameter 'door_val' which numerically indicates the position of the door. If the door is ajar, in such case the control is switched to stand-by mode - temperature, humidity and ventilation control are switched off, light stays on.
+
+### List of used functions
+*    send_data     - send data to Arduino API Cloud - control inputs, door
+                   position.
+
+*    email2        - send notification e-mail about detected opened door. It
+                   requires email 'door' id parameter.
+
+
+
+# Fan
+The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#fan). In M-file is an external function. It provides the value of the control output of the controller “fan act” and the current value of the sampling period “countN” as output parameters. It requires a series of input parameters that are used to perform a control output (setting) of temperature reduction and ventilation. The system control is two-position (on/off).
+
+
+
+# Temperature
+Vesna greenhouse temperature control file. M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#temperature) and a function that provides the value of the control input 'temp_S' and the mean value of the temperature 't_val', as well as current sample control error 'e_pN' and input 'u_pN' as output parameters. It requires a series of input parameters that are used to perform a control input of temperature regulation. System uses the PID type of controller.
+
+### List of used functions
+*   PID_con       - proportional-integral-derivative type of controller.
+
+
+# PID_con
+ PID temperature controller of the Vesna greenhouse. M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#pid_con) and a function that provides a new value of control input 'u', as well as previous values of control error 'e_pN' and input 'u_pN' as output parameters. It requires input parameter the current 'e' and the previous 'e_p' control error, as well as the previous value of the control output 'u_p'.
+
+
+
+# Humidity
+M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#humidity) and a function that provides the mean value of the humidity 'hum_val' and the control input 'pump_act' as output parameters. It requires a series of input parameters that are used to perform a control input of humidity control. The system controller is two-position (on/off), based on the minimal & maximal required humidity.
+
+
+
+# Light
+M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#light) and a function that provides the control input 'light_S' as output parameter. It requires a series of input parameters that are used to perform a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/nighttime lighting mode.
+
+
+# Terminator
+File for turning off control of Vesna. M-file does not require any input or output parameters. It terminates the control cycle and turns off all actuators in the greenhouse. This MUST be called after inturrapting 'vesna_control' to prevent the undesirable behaviour and damage of the system device.
+
+###  List of used functions
+*   reconnect     - connection to the Arduino API Cloud which ensures data
+                   transfer between the server and the control script.
+*   write_data    - write data to the Arduino API Cloud. All values are set
+                   to zero. 
