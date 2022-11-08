@@ -1,5 +1,9 @@
 The documentation of Smart Eco Greenhouse named Vesna is available on the platform Github in library Wiki.
-## Contents
+
+***
+
+### Contents
+* [About Smart Team](https://github.com/oravec-juraj/vesna/wiki/Smart-Team-Winter-2022)
 * [1 On/off control](https://github.com/jozef1v/SmartTeam/wiki/1-On-off-control)
 * [2 Review control code](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code)
 * [2.1 Errors](https://github.com/jozef1v/SmartTeam/wiki/2.1-Errors)
