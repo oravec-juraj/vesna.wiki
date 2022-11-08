@@ -1,4 +1,4 @@
-All MATLAB scripts are revived to be transparent and more efficient. Controllers and actuators are made as external functions in the separates M-files. Variables used in files are in a section named [List of variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables). 
+All MATLAB scripts are revived to be transparent and more efficient. Controllers and actuators are made as external functions in the separates M-files. Variables used in files are in a section named [List of variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables). 
 
 ***
 
