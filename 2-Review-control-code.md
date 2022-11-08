@@ -19,7 +19,7 @@ All MATLAB scripts are revived to be transparent and more efficient. Controllers
 >      the function terminator.m. Turns off actuators in Vesna. This
 >      prevention of damage to the greenhouse must be done manually. !!!
 
-Vesna intelligent greenhouse control script. M-file provides comprehensive management of several measured [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#vesna_control) of the system, including diagnostics of problems, detection of emerging anomalies, or providing support to the user.
+Vesna intelligent greenhouse control script. M-file provides comprehensive management of several measured [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#vesna_control) of the system, including diagnostics of problems, detection of emerging anomalies, or providing support to the user.
 
  Variables control in the code is decentralized. Each controlled variable (temperature, humidity, lighting), including door position detection and greenhouse ventilation, is based on external functions, creating individual control sections of Vesna. They download (measured) data from the Arduino API Cloud, where the values of control output are subsequently sent. In the event of a malfunction, the user is informed by e-mail, while programm tries to solve the emerged problem.
 ### List of used functions
@@ -43,7 +43,7 @@ Vesna intelligent greenhouse control script. M-file provides comprehensive manag
 
 # Door
 
-Vesna greenhouse door position detection file includes [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#door). DoorM file consists of a function that provides the command 'skip' to turn off the control in the greenhouse as an output parameter. It requires an input parameter 'door_val' which numerically indicates the position of the door. If the door is ajar, in such case the control is switched to stand-by mode - temperature, humidity and ventilation control are switched off, light stays on.
+Vesna greenhouse door position detection file includes [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#door). DoorM file consists of a function that provides the command 'skip' to turn off the control in the greenhouse as an output parameter. It requires an input parameter 'door_val' which numerically indicates the position of the door. If the door is ajar, in such case the control is switched to stand-by mode - temperature, humidity and ventilation control are switched off, light stays on.
 
 ### List of used functions
 *    send_data     - send data to Arduino API Cloud - control inputs, door
@@ -55,29 +55,29 @@ Vesna greenhouse door position detection file includes [variables](https://githu
 
 
 # Fan
-The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#fan). In M-file is an external function. It provides the value of the control output of the controller “fan act” and the current value of the sampling period “countN” as output parameters. It requires a series of input parameters that are used to perform a control output (setting) of temperature reduction and ventilation. The system control is two-position (on/off).
+The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#fan). In M-file is an external function. It provides the value of the control output of the controller “fan act” and the current value of the sampling period “countN” as output parameters. It requires a series of input parameters that are used to perform a control output (setting) of temperature reduction and ventilation. The system control is two-position (on/off).
 
 
 
 # Temperature
-Vesna greenhouse temperature control file. M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#temperature) and a function that provides the value of the control input 'temp_S' and the mean value of the temperature 't_val', as well as current sample control error 'e_pN' and input 'u_pN' as output parameters. It requires a series of input parameters that are used to perform a control input of temperature regulation. System uses the PID type of controller.
+Vesna greenhouse temperature control file. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#temperature) and a function that provides the value of the control input 'temp_S' and the mean value of the temperature 't_val', as well as current sample control error 'e_pN' and input 'u_pN' as output parameters. It requires a series of input parameters that are used to perform a control input of temperature regulation. System uses the PID type of controller.
 
 ### List of used functions
 *   PID_con       - proportional-integral-derivative type of controller.
 
 
 # PID_con
- PID temperature controller of the Vesna greenhouse. M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#pid_con) and a function that provides a new value of control input 'u', as well as previous values of control error 'e_pN' and input 'u_pN' as output parameters. It requires input parameter the current 'e' and the previous 'e_p' control error, as well as the previous value of the control output 'u_p'.
+ PID temperature controller of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#pid_con) and a function that provides a new value of control input 'u', as well as previous values of control error 'e_pN' and input 'u_pN' as output parameters. It requires input parameter the current 'e' and the previous 'e_p' control error, as well as the previous value of the control output 'u_p'.
 
 
 
 # Humidity
-M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#humidity) and a function that provides the mean value of the humidity 'hum_val' and the control input 'pump_act' as output parameters. It requires a series of input parameters that are used to perform a control input of humidity control. The system controller is two-position (on/off), based on the minimal & maximal required humidity.
+M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#humidity) and a function that provides the mean value of the humidity 'hum_val' and the control input 'pump_act' as output parameters. It requires a series of input parameters that are used to perform a control input of humidity control. The system controller is two-position (on/off), based on the minimal & maximal required humidity.
 
 
 
 # Light
-M-file consists of [variables](https://github.com/jozef1v/SmartTeam/wiki/List-of-variables#light) and a function that provides the control input 'light_S' as output parameter. It requires a series of input parameters that are used to perform a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/nighttime lighting mode.
+M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#light) and a function that provides the control input 'light_S' as output parameter. It requires a series of input parameters that are used to perform a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/nighttime lighting mode.
 
 
 # Terminator
