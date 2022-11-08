@@ -2,7 +2,7 @@ All type of variables used in each M-file can be find in this section.
 
 ***
 # VESNA_CONTROL
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#vesna_control) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#vesna_control) of the script.
 ### Variables
 
 _control script_
@@ -97,7 +97,7 @@ _fanM_
 
 ***
 # Door
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#door) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#door) of the script.
 ### Input variables
 *   door_val      - door opening position.
 
@@ -120,7 +120,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # Temperature
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#temperature) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#temperature) of the script.
 ### Input variables
 *    T_top         - temperature at the top of the greenhouse.
 *    T_bot         - temperature at the bottom of the greenhouse.
@@ -150,7 +150,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # PID_con
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#pid_con) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#pid_con) of the script.
 ### Input variables
 *   e             - current sample control error.
 *   e_p           - previous sample control error.
@@ -173,7 +173,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # Humidity
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#humidity) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#humidity) of the script.
 ###  Input variables
 *    HUM_bme       - humidity measured by BME680 sensor.
 *    HUM_dht       - humidity measured by DHT11 sensor.
@@ -188,7 +188,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # Light
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#light) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#light) of the script.
 ### Input variables
 *    light_val     - light intensity.
 *    time_up       - time to switch off daylight lighting and switch to
@@ -205,7 +205,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # Terminator
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#terminator) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#terminator) of the script.
 ### local variables
 *   options       - settings to connect to the Arduino API Cloud.
 
@@ -214,7 +214,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 
 ***
 # Email
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.1-Errors#email) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#email) of the script.
 ### Input variables
 *    id            - identifier of the emerged error. Specifies the type of
                    e-mail to send about the corresponding error.
@@ -237,7 +237,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.1-Errors#email
 
 ***
 # Reconnect
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#reconnect) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#reconnect) of the script.
 ### Output variables
    options       - settings to connect to the Arduino API Cloud.
 
@@ -252,7 +252,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # D_TYPE
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#d_type) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#d_type) of the script.
 ### Input variables
 * pid - identifier of the used device.
 ### Output variables
@@ -262,7 +262,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # Device
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#device) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#device) of the script.
 ### Input variables
 *  id            - identifier of the device type.
 
@@ -276,7 +276,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # SEND_DATA
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#send_data) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#send_data) of the script.
 ### Input variables
 *    light_S       - control input for on/off lighting control.
 
@@ -297,7 +297,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # WRITE_DATA
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#wite_data) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#wite_data) of the script.
 ### Input variables
 *    pid           - identifier of the used device.
 
@@ -316,7 +316,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # READ_DATA
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#read_data) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#read_data) of the script.
 ### Input variables
 *    pid           - identifier of the used device.
 
@@ -335,7 +335,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # LOAD_DATA
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-Cloud#load_data) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#load_data) of the script.
 ### Output variables
 *    time_up       - time to switch off daylight lighting and switch to
                     night temperature control.
@@ -388,7 +388,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Arduino-API-
 
 ***
 # Errors
-Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2.2-Errors#errors) of the script.
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#errors) of the script.
 ###  Input variables
 *   id            - identifier of the error. Specifies the type of e-mail
                    to send about the corresponding error.
