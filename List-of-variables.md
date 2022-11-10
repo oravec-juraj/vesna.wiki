@@ -1,4 +1,4 @@
-All type of variables used in each M-file can be find in this section.
+
 
 ### Contents
 * [About Smart Team](https://github.com/oravec-juraj/vesna/wiki/Smart-Team-Winter-2022)
@@ -10,6 +10,8 @@ All type of variables used in each M-file can be find in this section.
 * [4 Documentation](https://github.com/oravec-juraj/vesna/wiki/4-Documentation)
 * [List of variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables)
 
+***
+All type of variables used in each M-file can be find in this section.
 ***
 # VESNA_CONTROL
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#vesna_control) of the script.
