@@ -1,6 +1,6 @@
 # Welcome to the Vesna wiki!
 
-##  Smart Team Winter 2022
+##  Smart Team Winter 2022/2023
 
 ### Members:
 
