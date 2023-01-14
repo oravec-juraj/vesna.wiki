@@ -11,7 +11,7 @@
 * [List of variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables)
 
 ***
-All type of variables used in each M-file can be find in this section.
+All type of variables used in each M-files can be find in this section.
 ***
 # VESNA_CONTROL
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#vesna_control) of the script.
