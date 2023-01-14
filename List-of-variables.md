@@ -107,6 +107,16 @@ _fanM_
 *  fan_S         - control input for on/off ventilation control. Used
                        in function/s send_data.m, anomalies.m.
 
+# VESNA_INIT
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#VESNA_INIT) of the script.
+### Output variables
+*   count         - Vesna control iteration period
+*   e_k1          - control error in k-1 period
+*   e_k2          - control error in k-2 period
+*   id            - summarization data ID specification
+*   soil_min      - minimum preferred soil humidity
+*   u_k1          - control input in k-1 period
+
 ***
 # Door
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#door) of the script.
