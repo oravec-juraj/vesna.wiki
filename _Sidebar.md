@@ -1,5 +1,5 @@
 * [Smart Team](https://github.com/oravec-juraj/vesna/wiki/Smart-Team-Winter-2022)
-* [1 On/off control](https://github.com/oravec-juraj/vesna/wiki/1-On-off-control)
+* [1 PID control](https://github.com/oravec-juraj/vesna/wiki/1-On-off-control)
 * [2 Review control code](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code)
 * [2.1 Errors](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors)
 * [2.2 Arduino API Cloud](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud)
