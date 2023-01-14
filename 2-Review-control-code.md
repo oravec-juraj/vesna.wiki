@@ -39,6 +39,8 @@ Vesna intelligent greenhouse control script. M-file provides comprehensive manag
                        door position.
 *   anomalies         - detect the emergence of an unexpected situation -
                        anomaly & inform the user.
+# VESNA_INIT
+File for initialization of basic variables in Vesna greenhouse control. Initialization of Vesna includes [variables].(https://github.com/oravec-juraj/vesna/wiki/List-of-variables#VESNA_INIT). M-file doesn't require any input parameters. Output parameters provide basic initialization (setup) of variables which entry control file even before control loop.
 
 
 # Door
@@ -67,7 +69,7 @@ Vesna greenhouse temperature control file. M-file consists of [variables](https:
 
 
 # PID_con
- PID temperature controller of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#pid_con) and a function that provides a new value of control input 'u', as well as previous values of control error 'e_pN' and input 'u_pN' as output parameters. It requires input parameter the current 'e' and the previous 'e_p' control error, as well as the previous value of the control output 'u_p'.
+File for setting the control input of the PID controller. M-file consists of a function that provides the series of control output parameters. It requires a series of input parameters to set control input.
 
 
 
