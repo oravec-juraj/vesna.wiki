@@ -164,24 +164,23 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 # PID_con
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#pid_con) of the script.
 ### Input variables
-*   e             - current sample control error.
-*   e_p           - previous sample control error.
-*   u_p           - previous sample control input.
+   e             - control error in k period
+   e_p1          - control error in k-1 period
+   e_p2          - control error in k-2 period
+   T_d           - derivative gain
+   T_i           - integral gain
+   T_s           - sampling period (in minutes)
+   u_p1          - control input in k-1 period
+   Z_r           - proportional gain
 
 ###  Output variables
-*   u             - current sample control input.
-*   e_pN          - aktualization of the control error in previous time
-                   sampling.
-*   u_pN          - aktualization of the control input in previous time
-                   sampling.
+   e_pN1         - update control error in k-1 period
+   e_pN2         - update control error in k-2 period
+   u             - control input in k period
+   u_pN1         - update control input in k-1 period
 
 ###  Local variables
-*   Z_r           - proportional component (gain) of the PID controller.
-*   T_i           - integration component (time constant) of the PID
-                   controller.
-*   T_d           - derivative component (transport delay) of the PID
-                   controller.
-*   u_d           - control input difference.
+u_d           - control input difference
 
 ***
 # Humidity
