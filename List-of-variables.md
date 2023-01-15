@@ -425,7 +425,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#erro
 
 ***
 # Anomalies
-
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#anomalies) of the script.
 ### Input variables
 *   count         - Vesna control iteration period
 *   fan_off       - turn off the fan
