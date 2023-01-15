@@ -423,3 +423,33 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#erro
 *   eType         - type of the detected error (error specification).
 *   eMessage      - description of the detected error (error message).
 
+***
+# Anomalies
+
+### Input variables
+*   count         - Vesna control iteration period
+*   fan_off       - turn off the fan
+*   fan_on        - turn on the fan
+*   fan_S         - fan control input
+*   HUM_avg       - humidity mean value
+*   h_max         - maximum preferred humidity
+*   h_min         - minimum preferred humidity
+*   hum_off       - turn off the humidifier
+*   hum_on        - turn on the humidifier
+*   hum_S         - humidity control input
+*   irr_S         - irrigation control input
+*   light_int     - minimum preferred light intensity
+*   light_off     - turn off the light
+*   light_on      - turn on the light
+*   light_S       - lighting control input
+*   light_val     - light intensity
+*   soil_hum      - soil humidity
+*   soil_min      - minimum preferred soil humidity
+*   T_avg         - temperature mean value
+*   temp_S        - temperature control input
+*   t_h           - current time hour
+*   time_down     - daytime control start
+*   time_up       - night-time control start
+*   t_max         - maximum preferred temperature
+*   vent_duration - ventilation duration
+*   vent_start    - ventilation period
