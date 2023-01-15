@@ -144,34 +144,29 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 *   countN        - 'count' variable update
 *   u             - fan control input
 ***
-# Temperature
-Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#temperature) of the script.
+# Heat
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#heat) of the script.
 ### Input variables
-*    T_top         - temperature at the top of the greenhouse.
-*    T_bot         - temperature at the bottom of the greenhouse.
-*    time_up       - time to switch off daylight lighting and switch to
-                    night temperature control.
-*    time_down     - time to switch on daylight lighting and switch to
-                    day temperature control.
-*    w_day         - daytime temperature setpoint.
-*    w_night       - night-time temperature setpoint.
-*    e_p           - control error in previous time sampling.
-*    u_p           - control input in previous time sampling.
-*    t_h           - current time hour.
+*    e_p           - temperature control error in k period
+*   T_bot         - temperature (bottom of the greenhouse)
+*   t_h           - current time hour
+*   time_down     - daytime control start
+*   time_up       - night-time control start
+*   T_top         - temperature (top of the greenhouse)
+*   u_p           - temperature control input in k period
+*   w_day         - daytime temperature setpoint
+*   w_night       - night-time temperature setpoint
 
 ### Output variables
-*    temp_S        - control input for PID controller type temperature
-                    control.
-*    t_val         - average value of the temperature in the greenhouse.
-*    e_pN          - aktualization of the control error in previous time
-                    sampling.
-*    u_pN          - aktualization of the control input in previous time
-                    sampling.
+*   e             - temperature control error in k period
+*   e_pN1         - update temperature control error in k-1 period
+*   e_pN2         - update temperature control error in k-2 period
+*   t_val         - mean temperature
+*   u             - temperature control input in k period
+*   u_pN1         - update temperature control input in k-1 period
 
 ###  Local variables
-*    w             - current temperature setpoint.
-*    e             - current control error.
-*    u             - current control input.
+*    w             - temperature setpoint in k period
 
 ***
 # PID_con
