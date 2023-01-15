@@ -61,14 +61,14 @@ Vesna greenhouse door position detection file includes [variables](https://githu
 The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#fan). In M-file is an external function that provides the value of the control input and the current value of the sampling period as output parameters. It requires a series of input parameters that are used to set a control input for fan. The system controller is two-position (on/off), based on maximum preferred temperature, respectively ventilation cycle.
 
 
-
-# Temperature
-Vesna greenhouse temperature control file. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#temperature) and a function that provides the value of the control input 'temp_S' and the mean value of the temperature 't_val', as well as current sample control error 'e_pN' and input 'u_pN' as output parameters. It requires a series of input parameters that are used to perform a control input of temperature regulation. System uses the PID type of controller.
+***
+# Heat
+File for heating of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#heat) and a function that provides the value of the control input and error in current and previous sampling pariod (and control error in k-2 period) and the mean value of the measured temperature. It requires a series of input parameters that are used to set a control input of temperature regulation. System uses the PID type of controller.
 
 ### List of used functions
-*   PID_con       - proportional-integral-derivative type of controller.
+*   PID_con       - incremental proportional-integral-derivative type of controller
 
-
+***
 # PID_con
 File for setting the control input of the PID controller. M-file consists of a function that provides the series of control output parameters. It requires a series of input parameters to set control input.
 
