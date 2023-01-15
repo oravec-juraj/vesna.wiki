@@ -205,6 +205,16 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 *    u             - humidity control input
 
 ***
+# Irrigation
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#irrigation) of the script.
+### Input variables
+*   soil_hum      - soil humidity
+*   soil_min      - minimum preferred soil humidity
+
+### Output variables
+%   u             - irrigator control input
+
+***
 # Light
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#light) of the script.
 ### Input variables
