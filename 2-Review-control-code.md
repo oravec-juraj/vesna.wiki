@@ -73,16 +73,19 @@ File for heating of the Vesna greenhouse. M-file consists of [variables](https:/
 File for setting the control input of the PID controller. M-file consists of a function that provides the series of control output parameters. It requires a series of input parameters to set control input.
 
 
-
+***
 # Humidity
 M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#humidity) and a function that provides the mean value of the humidity 'hum_val' and the control input 'pump_act' as output parameters. It requires a series of input parameters that are used to perform a control input of humidity control. The system controller is two-position (on/off), based on the minimal & maximal required humidity.
 
+***
+#irrigation
+File for irrigating of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#irrigation) and a function that provides the irrigator control input as output parameter. It requires the soil humidity and minimum preferred soil humidity as input parameters. The system controller is two-position (on/off), based on the minimum preferred soil humidity.
 
-
+***
 # Light
 M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#light) and a function that provides the control input 'light_S' as output parameter. It requires a series of input parameters that are used to perform a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/nighttime lighting mode.
 
-
+***
 # Terminator
 File for turning off control of Vesna. M-file does not require any input or output parameters. It terminates the control cycle and turns off all actuators in the greenhouse. This MUST be called after inturrapting 'vesna_control' to prevent the undesirable behaviour and damage of the system device.
 
