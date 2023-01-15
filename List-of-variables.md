@@ -435,10 +435,18 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 # Errors
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#errors) of the script.
 ###  Input variables
-*   id            - identifier of the error. Specifies the type of e-mail
-                   to send about the corresponding error.
-*   spec          - specifies to send an e-mail and display the error to
-                   the Command Window.
+*   id            - error identifier
+*   spec          - e-mail send attempts
+
+### Output variables
+*   options       - settings to connect to the Arduino API Cloud
+
+### Local variables
+*   eType         - type of the detected error (error specification)
+*   eMessage      - description of the detected error (error message)
+*   keySet        - array of error specifications
+*   valueSet1     - array of error titles
+*   valueSet2     - array of error bodies
 
 ###  Output variables
 *   options       - settings to connect to the Arduino API Cloud.
