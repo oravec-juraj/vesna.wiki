@@ -194,16 +194,15 @@ u_d           - control input difference
 # Humidity
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#humidity) of the script.
 ###  Input variables
-*    HUM_bme       - humidity measured by BME680 sensor.
-*    HUM_dht       - humidity measured by DHT11 sensor.
-*    h_max         - maximum permitted humidity in the greenhouse.
-*    h_min         - minimum permitted humidity in the greenhouse.
-*    hum_on        - turn on the humidifier.
-*    hum_off       - turn off the humidifier.
+*   h_max         - maximum preferred humidity
+*   h_min         - minimum preferred humidity
+*   HUM_bme       - humidity (BME680 sensor)
+*   HUM_dht       - humidity (DHT11 sensor)
+*   hum_on        - turn on the humidifier
+*   hum_off       - turn off the humidifier
 
 ###  Output variables
-*    hum_val       - average value of the humidity in the greenhouse.
-*    hum_S         - control input for on/off humidity control.
+*    u             - humidity control input
 
 ***
 # Light
