@@ -108,6 +108,7 @@ _fanM_
 *  fan_S         - control input for on/off ventilation control. Used
                        in function/s send_data.m, anomalies.m.
 
+***
 # VESNA_INIT
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#VESNA_INIT) of the script.
 ### Output variables
@@ -252,6 +253,27 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#emai
 *   source        - sender's e-mail address
 *   spec          - e-mail send attempts
 *   subj          - name of the detected error (e-mail subject)
+*   valueSet1     - array of e-mail titles
+*   valueSet2     - array of e-mail bodies
+
+
+***
+# Email2
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#email2) of the script.
+### Input variables
+* id            - identifier of the emerged e-mail
+
+### Local variables
+*   data          - user e-mail credentials
+*   destin        - recipient's e-mail address
+*   email_times   - container of latest sent e-mail times
+*   fileID        - loaded file ID
+*   keySet        - array of e-mail specifications
+*   msg           - description of the detected anomaly (e-mail message)
+*   password      - sender's password
+*   source        - sender's e-mail address
+*   spec          - e-mail send attempts
+*   subj          - type of the detected anomaly (e-mail subject)
 *   valueSet1     - array of e-mail titles
 *   valueSet2     - array of e-mail bodies
 
