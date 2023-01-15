@@ -40,7 +40,7 @@ Vesna intelligent greenhouse control script. M-file provides comprehensive manag
 *   anomalies         - detect the emergence of an unexpected situation -
                        anomaly & inform the user.
 # VESNA_INIT
-File for initialization of basic variables in Vesna greenhouse control. Initialization of Vesna includes [variables].(https://github.com/oravec-juraj/vesna/wiki/List-of-variables#VESNA_INIT). M-file doesn't require any input parameters. Output parameters provide basic initialization (setup) of variables which entry control file even before control loop.
+File for initialization of basic variables in Vesna greenhouse control. Initialization of Vesna includes [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#VESNA_INIT). M-file doesn't require any input parameters. Output parameters provide basic initialization (setup) of variables which entry control file even before control loop.
 
 
 # Door
