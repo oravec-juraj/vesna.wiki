@@ -454,3 +454,9 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#anom
 *   t_max         - maximum preferred temperature
 *   vent_duration - ventilation duration
 *   vent_start    - ventilation period
+
+***
+# CREDENTIALS
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#credentials) of the script.
+### Output variables
+* data          - Arduino API Cloud connection credentials (id & secret)
