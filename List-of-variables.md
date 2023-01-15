@@ -242,19 +242,18 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#emai
                    e-mail to send about the corresponding error.
 
 ### Local variables
-*    subj          - type of the detected error (e-mail subject).
-
-*    msg           - description of the detected error (e-mail message).
-
-*    source        - sender's e-mail address.
-
-*    destination   - recipient's e-mail address.
-
-*    password      - sender's password.
-
-*    setpref       - set preference of Outlook SMTP.
-
-*    props         - set Outlook server properties.
+ data          - user e-mail credentials
+*   destin        - recipient's e-mail address
+*   email_times   - container of the latest sent e-mail times
+*   fileID        - loaded file ID
+*   keySet        - array of e-mail specifications
+*   msg           - description of the detected error (e-mail message)
+*   password      - sender's password
+*   source        - sender's e-mail address
+*   spec          - e-mail send attempts
+*   subj          - name of the detected error (e-mail subject)
+*   valueSet1     - array of e-mail titles
+*   valueSet2     - array of e-mail bodies
 
 
 ***
