@@ -460,3 +460,9 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#anom
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#credentials) of the script.
 ### Output variables
 * data          - Arduino API Cloud connection credentials (id & secret)
+
+***
+# CREDENTIALS2
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#credentials2) of the script.
+### Output variables
+* data          - send e-mail credentials (sender's & recipient's e-mails, sender's e-mail password)
