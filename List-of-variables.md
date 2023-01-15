@@ -498,3 +498,4 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#credentials2) of the script.
 ### Output variables
 * data          - send e-mail credentials (sender's & recipient's e-mails, sender's e-mail password)
+Up to [section](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
