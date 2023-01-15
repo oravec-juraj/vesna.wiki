@@ -286,16 +286,16 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 # Device
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#device) of the script.
 ### Input variables
-*  pid           - identifier of the demanded device
+*  id            - identifier of the demanded device type
 
 ### Output variables
-*    PID           - Arduino API Cloud PID identificator for the demanded device
+*    ID            - Arduino API Cloud ID identificator for the type the demanded device
 
 ### Local variables
-*   fileID        - loaded file PID
-*   keySet        - PID specs
-*   type_d        - container of PIDs of available devices
-*   valueSet      - PID values
+*   device        - container of IDs of available device types
+*   fileID        - loaded file ID
+*   keySet        - ID specs
+*   valueSet      - ID values
 
 
 ***
