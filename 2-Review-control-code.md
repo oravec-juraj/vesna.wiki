@@ -58,7 +58,7 @@ Vesna greenhouse door position detection file includes [variables](https://githu
 
 
 # Fan
-The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#fan). In M-file is an external function. It provides the value of the control output of the controller “fan act” and the current value of the sampling period “countN” as output parameters. It requires a series of input parameters that are used to perform a control output (setting) of temperature reduction and ventilation. The system control is two-position (on/off).
+The cooling and ventilation control file can be found in script named fanM.m with [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#fan). In M-file is an external function that provides the value of the control input and the current value of the sampling period as output parameters. It requires a series of input parameters that are used to set a control input for fan. The system controller is two-position (on/off), based on maximum preferred temperature, respectively ventilation cycle.
 
 
 
