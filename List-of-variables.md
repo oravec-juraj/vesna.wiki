@@ -132,16 +132,17 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 # Fan
 Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control-code#fan) of the script.
 ###  Input variables
-*    T_avg         - average value of the temperature in the greenhouse.
-*    t_max         - maximum permitted temperature in the greenhouse.
-*    fan_on        - turn on the fan.
-*    fan_off       - turn off the fan.
-*    count         - iteration cycle number.
+*   count         - Vesna control iteration period
+*   fan_off       - turn off the fan
+*   fan_on        - turn on the fan
+*   T_avg         - temperature mean value
+*   t_max         - maximum preferred temperature
+*   vent_duration - ventilation duration
+*   vent_start    - ventilation period 
 
-###  List of output variables
-*    fan_S         - control input for on/off ventilation control.
-*    countN        - actualization of 'count' variable.
-
+### Output variables
+*   countN        - 'count' variable update
+*   u             - fan control input
 ***
 # Temperature
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#temperature) of the script.
