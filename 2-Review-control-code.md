@@ -94,3 +94,7 @@ File for turning off control of Vesna. M-file does not require any input or outp
                    transfer between the server and the control script.
 *   write_data    - write data to the Arduino API Cloud. All values are set
                    to zero. 
+
+***
+# Plant_set
+File for assigning plant data from local dataset. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#plant_set) and a function that provides the series of plant assigned data as output parameters. It requires specific plant ID and datetime control time as input parameters.
