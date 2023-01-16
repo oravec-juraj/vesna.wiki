@@ -385,54 +385,48 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 # LOAD_DATA
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#load_data) of the script.
 ### Output variables
-*    time_up       - time to switch off daylight lighting and switch to
-                    night temperature control.
+*   door_val      - door opening position
+*   e_k1          - control error in k-1 period
+*   e_k2          - control error in k-2 period
+*   fan_off       - turn off the fan
+*   fan_on        - turn on the fan
+*   fan_S         - fan control input
+*   hierarchy     - login permission access
+*   h_max         - maximum preferred humidity
+*   h_min         - minimum preferred humidity
+*   hum_bme       - humidity (BME680 sensor)
+*   hum_dht       - humidity (DHT11 sensor)
+*   hum_off       - turn off the humidifier
+*   hum_on        - turn on the humidifier
+*   hum_S         - humidity control input
+*   hum_val       - mean humidity
+*   irr_S         - irrigation control input
+*   light_int     - minimum preferred light intensity
+*   light_off     - turn off the light
+*   light_on      - turn on the light
+*   light_S       - lighting control input
+*   light_val     - light intensity
+*   plant_id      - plant ID
+*   samp          - sampling period
+*   soil_hum      - soil humidity
+*   time_down     - daytime control start
+*   time_up       - night-time control start
+*   T_bot         - temperature (bottom of the greenhouse)
+*   t_d           - derivative gain
+*   temp_S        - temperature control input
+*   t_i           - integral gain
+*   t_max         - maximum preferred temperature
+*   T_top         - temperature (top of the greenhouse)
+*   t_val         - mean temperature
+*   u_k1          - control input in k-1 period
+*   vent_dur      - ventilation duration
+*   vent_start    - ventilation period
+*   w_day         - daytime temperature setpoint
+*   w_night       - night-time temperature setpoint
+*   z_r           - proportional gain
 
-*    time_down     - time to switch on daylight lighting and switch to day
-                    temperature control.
-
-*    light_on      - turn on the light.
-
-*    light_off     - turn off the light.
-
-*    light_int     - minimum permitted light intensity.
-
-*    t_max         - maximum permitted temperature in the greenhouse
-                    (controlled by a fan).
-
-*    w_day         - daytime temperature setpoint. Timed by 'time_down' &
-                    'time_up'.
-
-*    w_night       - night-time temperature setpoint. Timed by 'time_up' &
-                    'time_down'.
-
-*    fan_on        - turn on the fan.
-
-*    fan_off       - turn off the fan.
-
-*    h_max         - maximum permitted humidity in the greenhouse (regulated
-                   by humidifier).
-
-*    h_min         - minimum permitted humidity in the greenhouse (regulated
-                    by humidifier).
-
-*    hum_on        - turn on the humidifier.
-
-*    hum_off       - turn off the humidifier.
-
-*    samp          - sampling period.
-
-*    door_val      - door opening position.
-
-*    light_val     - light intensity.
-
-*    T_top         - temperature at the top of the greenhouse.
-
-*    T_bot         - temperature at the bottom of the greenhouse.
-
-*    hum_bme       - humidity measured by BME680 sensor.
-
-*    hum_dht       - humidity measured by DHT11 sensor.
+###  Local functions
+*   options       - settings to connect to the Arduino API Cloud
 
 ***
 # Errors
