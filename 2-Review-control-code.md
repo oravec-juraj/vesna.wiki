@@ -78,12 +78,12 @@ File for setting the control input of the PID controller. M-file consists of a f
 M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#humidity) and a function that provides the mean value of the humidity 'hum_val' and the control input 'pump_act' as output parameters. It requires a series of input parameters that are used to perform a control input of humidity control. The system controller is two-position (on/off), based on the minimal & maximal required humidity.
 
 ***
-#irrigation
+# Irrigation
 File for irrigating of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#irrigation) and a function that provides the irrigator control input as output parameter. It requires the soil humidity and minimum preferred soil humidity as input parameters. The system controller is two-position (on/off), based on the minimum preferred soil humidity.
 
 ***
 # Light
-M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#light) and a function that provides the control input 'light_S' as output parameter. It requires a series of input parameters that are used to perform a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/nighttime lighting mode.
+M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#light) and a function that provides the lighting control input as output parameter. It requires a series of input parameters that are used to set a control input of the lighting control. The system controller is two-position (on/off), based on the external light intensity as well as daytime/night-time lighting mode.
 
 ***
 # Terminator
