@@ -218,18 +218,16 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 # Light
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#light) of the script.
 ### Input variables
-*    light_val     - light intensity.
-*    time_up       - time to switch off daylight lighting and switch to
-                    night temperature control.
-*    time_down     - time to switch on daylight lighting and switch to day
-                    temperature control.
-*    light_int     - minimum permitted light intensity.
-*    light_on      - turn on the light.
-*    light_off     - turn off the light.
-*    t_h           - current time hour.
+*   light_int     - minimum preferred light intensity
+*   light_off     - turn off the light
+*   light_on      - turn on the light
+*   light_val     - light intensity
+*   t_h           - current time hour
+*   time_down     - daytime control start
+*   time_up       - night-time control start
 
 ### Output variables
-*   light_S       - control input for on/off lighting control.
+*   u             - lighting control input
 
 ***
 # Terminator
