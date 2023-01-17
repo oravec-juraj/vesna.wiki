@@ -245,7 +245,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 *   soil_min      - minimum preferred soil humidity
 
 ### Output variables
-%   u             - irrigator control input
+*   u             - irrigator control input
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
