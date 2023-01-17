@@ -553,3 +553,28 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 * data          - send e-mail credentials (sender's & recipient's e-mails, sender's e-mail password)
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
+
+***
+# NN_LOAD
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/3-SmartSensor-based-on-the-neural-network#nn_load) of the script.
+### Output variables
+*   pos           - door opening position - neural network data
+
+### Local variables
+*   bme_vals      - BME sensor humidity data set (of length 'samples')
+*   bot_vals      - bottom greenhouse temperature data set (of length
+                   'samples')
+*   data_bme      - N-last humidity data from BME sensor
+*   data_bot      - N-last bottom greenhouse temperature data
+*   data_dht      - N-last humidity data from DHT sensor
+*   data_top      - N-last top greenhouse temperature data
+*   dht_vals      - DHT sensor humidity data set (of length 'samples')
+*   inputs        - input data for Python neural network
+*   options       - settings to connect to the Arduino API Cloud
+*   samples       - the smallest necessary length of the time series of
+*                   data for detection
+*   time_vals     - time data set (of length 'samples')
+*   top_vals      - top greenhouse temperature data set (of length
+*                   'samples')
+
+Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
