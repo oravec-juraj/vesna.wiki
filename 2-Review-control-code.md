@@ -63,7 +63,8 @@ The cooling and ventilation control file can be found in script named fanM.m wit
 
 ***
 # Heat
-File for heating of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#heat) and a function that provides the value of the control input and error in current and previous sampling pariod (and control error in k-2 period) and the mean value of the measured temperature. It requires a series of input parameters that are used to set a control input of temperature regulation. System uses the PID type of controller.
+File for heating of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#heat) 
+and a function that provides the value of the control input and error in current and previous sampling pariod (and control error in k-2 period) and the mean value of the measured temperature. It requires a series of input parameters that are used to set a control input of temperature regulation. System uses the PID type of controller.
 
 ### List of used functions
 *   PID_con       - incremental proportional-integral-derivative type of controller
