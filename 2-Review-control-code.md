@@ -98,3 +98,6 @@ File for turning off control of Vesna. M-file does not require any input or outp
 ***
 # Plant_set
 File for assigning plant data from local dataset. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#plant_set) and a function that provides the series of plant assigned data as output parameters. It requires specific plant ID and datetime control time as input parameters.
+
+###  List of used functions
+*   data          - loaded JSON plant data
