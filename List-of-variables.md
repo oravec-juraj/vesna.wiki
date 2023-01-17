@@ -372,19 +372,15 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 # SEND_DATA
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#send_data) of the script.
 ### Input variables
-*    light_S       - control input for on/off lighting control.
-
-*    hum_on        - turn on the humidifier.
-
-*    hum_off       - turn off the humidifier.
-
-*    temp_S        - control input for PID controller type temperature control.
-
-*    hum_S         - control input for on/off humidity control.
-
-*    fan_S         - control input for on/off ventilation control.
-
-*    door_val      - door opening position.
+*    doorNN        - door opening position - neural network data
+*   e_k1          - control error in k-1 period
+*   e_k2          - control error in k-2 period
+*   fan_S         - fan control input
+*   hum_S         - humidity control input
+*   irr_S         - irrigation control input
+*   light_S       - lighting control input
+*   temp_S        - temperature control input
+*   u_k1          - control input in k-1 period
 
 ### Local variables
 *   options       - settings to connect to the Arduino API Cloud.
