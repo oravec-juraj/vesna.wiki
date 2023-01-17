@@ -572,9 +572,9 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/3-SmartSensor-b
 *   inputs        - input data for Python neural network
 *   options       - settings to connect to the Arduino API Cloud
 *   samples       - the smallest necessary length of the time series of
-*                   data for detection
+                   data for detection
 *   time_vals     - time data set (of length 'samples')
 *   top_vals      - top greenhouse temperature data set (of length
-*                   'samples')
+                   'samples')
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
