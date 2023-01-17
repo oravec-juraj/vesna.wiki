@@ -17,96 +17,52 @@ All type of variables used in each M-files can be find in this section.
 # VESNA_CONTROL
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#vesna_control) of the script.
 ### Variables
-
-_control script_
-
-* count         - iteration cycle number. Used in function/s fanM.m,
-                       anomalies.m.
-* e_p           - initialization of control error. Used in function/s
-                       heatM.m.
-* u_p           - initialization of control input. Used in function/s
-                       heatM.m.
-* t_h           - current time hour. Used in function/s lightM.m,
-                       heatM.m, anomalies.m.
-* time1         - initialization of elapsed time.
-* time2         - ETL elapsed time in script operation mode.
-
-_load_data_
-
-*  time_up       - time to switch off daylight lighting and switch to
-                       night temperature control. Used in function/s
-                       lightM.m, heatM.m, anomalies.m.
-* time_down     - time to switch on daylight lighting and switch to
-                       day temperature control. Used in function/s
-                       lightM.m, heatM.m, anomalies.m.
-* light_on      - turn on the light. Used in function/s lightM.m,
-                       anomalies.m.
-* light_off     - turn off the light. Used in function/s lightM.m,
-                       anomalies.m.
-* light_int     - minimum permitted light intensity. Used in
-                       function/s lightM.m, anomalies.m.
-* t_max         - maximum permitted temperature in the greenhouse
-                       (regulated by a fan). Used in function/s fanM.m,
-                       anomalies.m.
-*  w_day         - daytime temperature setpoint. Timed by 'time_down'
-                       & 'time_up'. Used in function/s heatM.m.
-*  w_night       - night-time temperature setpoint. Timed by 'time_up'
-                       & 'time_down'. Used in function/s heatM.m.
-* fan_on        - turn on the fan. Used in function/s fanM.m,
-                       anomalies.m.
-*  fan_off       - turn off the fan. Used in function/s fanM.m,
-                       anomalies.m.
-* h_max         - maximum permitted humidity in the greenhouse
-                       (regulated by humidifier). Used in function/s
-                       humidM.m, anomalies.m.
-*  h_min         - minimum permitted humidity in the greenhouse
-                       (regulated by humidifier). Used in function/s
-                       humidM.m, anomalies.m.
-*  hum_on        - turn on the humidifier. Used in function/s
-                       humidM.m, anomalies.m.
-*  hum_off       - turn off the humidifier. Used in function/s
-                       humidM.m, anomalies.m.
-*  samp          - sampling period.
-*  door_val      - door opening position. Used in function/s doorM.m,
-                       send_data.m.
-*  light_val     - light intensity. Used in function/s lightM.m,
-                       anomalies.m.
-*  T_top         - temperature at the top of the greenhouse. Used in
-                       function/s heatM.m.
-*   T_bot         - temperature at the bottom of the greenhouse. Used
-                       in function/s heatM.m.
-*  hum_bme       - humidity measured by BME680 sensor. Used in
-                       function/s humidM.m.
-*  hum_dht       - humidity measured by DHT11 sensor. Used in
-                       function/s humidM.m.
-
-_doorM_
-
-*  skip          - skip current control period.
-
-_lightM_
-
-*  light_S       - control input for on/off lighting control. Used in
-                       function/s send_data.m, anomalies.m.
-
-_heatM_
-
-*  temp_S        - control input for PID controller type temperature
-                       control. Used in function/s send_data.m.
-*  t_val         - average value of the temperature in the greenhouse.
-                       Used in function/s fanM.m, anomalies.m.
-
-_humidM_
-
-* hum_S         - control input for on/off humidity control. Used in
-                       function/s send_data.m, anomalies.m.
-*  hum_val       - average value of the humidity in the greenhouse.
-                       Used in function/s anomalies.m.
-
-_fanM_
-
-*  fan_S         - control input for on/off ventilation control. Used
-                       in function/s send_data.m, anomalies.m.
+*   count             - Vesna control iteration period
+*   door_val          - door opening position
+*   doorNN            - door opening position - neural network data
+*   e                 - control error in k period
+*   e_k1              - control error in k-1 period
+*   e_k2              - control error in k-2 period
+*   fan_off           - turn off the fan
+*   fan_on            - turn on the fan
+*   fan_S             - fan control input
+*   hierarchy         - login permission access
+*   h_max             - maximum preferred humidity
+*   h_min             - minimum preferred humidity
+*   HUM_bme           - humidity (BME680 sensor)
+*   HUM_dht           - humidity (DHT11 sensor)
+*   hum_off           - turn off the humidifier
+*   hum_on            - turn on the humidifier
+*   hum_S             - humidity control input
+*   hum_val           - mean humidity
+*   id                - identifier for sending summarization e-mail
+*   irr_S             - irrigation control input
+*   light_off         - turn off the light
+*   light_on          - turn on the light
+*   light_S           - lighting control input
+*   light_val         - light intensity
+*   plant_id          - plant ID
+*   samp              - sampling period
+*   skip              - manipulate Vesna control loop
+*   soil_hum          - soil humidity
+*   soil_min          - minimum preferred soil humidity
+*   T_bot             - temperature (bottom of the greenhouse)
+*   t_d               - derivative gain
+*   temp_S            - temperature control input
+*   t_h               - current time hour
+*   t_i               - integral gain
+*   time1             - initialization of elapsed time
+*   time_down         - daytime control start
+*   time_up           - night-time control start
+*   t_max             - maximum preferred temperature
+*   T_top             - temperature (top of the greenhouse)
+*   t_val             - mean temperature
+*   u_k1              - control input in k-1 period
+*   vent_dur          - ventilation duration
+*   vent_start        - ventilation period
+*   w_day             - daytime temperature setpoint
+*   w_night           - night-time temperature setpoint
+*   z_r               - proportional gain
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
