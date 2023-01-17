@@ -107,6 +107,7 @@ _fanM_
 
 *  fan_S         - control input for on/off ventilation control. Used
                        in function/s send_data.m, anomalies.m.
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
 # VESNA_INIT
@@ -118,6 +119,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 *   id            - summarization data ID specification
 *   soil_min      - minimum preferred soil humidity
 *   u_k1          - control input in k-1 period
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
 # Plant_set
@@ -132,6 +134,7 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 *   t_max         - maximum preferred temperature
 *   w_day         - daytime temperature setpoint
 *   w_night       - night-time temperature setpoint
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
 # Door
@@ -148,6 +151,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 ### Output variables
 *   skip          - command to turn off the Vesna regulation (activated by
                    the presence of an open door).
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
 # Fan
@@ -164,6 +168,7 @@ Back to [description](https://github.com/jozef1v/SmartTeam/wiki/2-Review-control
 ### Output variables
 *   countN        - 'count' variable update
 *   u             - fan control input
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 ***
 # Heat
@@ -189,6 +194,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 
 ###  Local variables
 *    w             - temperature setpoint in k period
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -227,6 +233,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 
 ###  Output variables
 *    u             - humidity control input
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -254,6 +261,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 
 ### Output variables
 *   u             - lighting control input
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -271,6 +279,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#emai
 ### Input variables
 *    id            - identifier of the emerged error. Specifies the type of
                    e-mail to send about the corresponding error.
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ### Local variables
@@ -286,6 +295,7 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 *   subj          - name of the detected error (e-mail subject)
 *   valueSet1     - array of e-mail titles
 *   valueSet2     - array of e-mail bodies
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -307,6 +317,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#emai
 *   subj          - type of the detected anomaly (e-mail subject)
 *   valueSet1     - array of e-mail titles
 *   valueSet2     - array of e-mail bodies
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -324,6 +335,7 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 *   response      - Arduino API Cloud response. It provides all
                    the information about the connection to the server.
 *   access_token  - access token of the Arduino API Cloud connection.
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -351,6 +363,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 *   fileID        - loaded file ID
 *   keySet        - ID specs
 *   valueSet      - ID values
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -373,6 +386,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 
 ### Local variables
 *   options       - settings to connect to the Arduino API Cloud.
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -412,6 +426,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 ### Local variables
 *    spec          - specifies to send an e-mail and display the error to
                    the Command Window.
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
@@ -460,6 +475,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API
 
 ###  Local functions
 *   options       - settings to connect to the Arduino API Cloud
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 
@@ -479,6 +495,7 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.1-Errors#erro
 *   keySet        - array of error specifications
 *   valueSet1     - array of error titles
 *   valueSet2     - array of error bodies
+
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 
