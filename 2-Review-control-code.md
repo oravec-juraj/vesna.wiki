@@ -101,3 +101,7 @@ File for assigning plant data from local dataset. M-file consists of [variables]
 
 ###  List of used functions
 *   data          - loaded JSON plant data
+
+***
+# default.json
+File with default values of Eco greenhouse VESNA are loaded after crash.
