@@ -174,7 +174,7 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 # Heat
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#heat) of the script.
 ### Input variables
-*    e_p           - temperature control error in k period
+*   e_p           - temperature control error in k period
 *   T_bot         - temperature (bottom of the greenhouse)
 *   t_h           - current time hour
 *   time_down     - daytime control start
@@ -192,8 +192,8 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 *   u             - temperature control input in k period
 *   u_pN1         - update temperature control input in k-1 period
 
-###  Local variables
-*    w             - temperature setpoint in k period
+### Local variables
+*  w             - temperature setpoint in k period
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
