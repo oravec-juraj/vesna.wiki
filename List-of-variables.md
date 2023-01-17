@@ -572,3 +572,51 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/3-SmartSensor-b
                    'samples')
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
+
+***
+# SMMR
+Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#smmr) of the script.
+### Input variables
+*   door_val      - door opening position
+*   fan_S         - fan control input
+*   h_max         - maximum preferred humidity
+*   h_min         - minimum preferred humidity
+*   HUM_bme       - humidity (BME680 sensor)
+*   HUM_dht       - humidity (DHT11 sensor)
+*   hum_S         - humidity control input
+*   id            - identifier of the emerged e-mail
+*   irr_S         - irrigation control input
+*   light_int     - minimum preferred light intensity
+*   light_S       - lighting control input
+*   light_val     - light intensity
+*   samp          - sampling period
+*   soil_hum      - soil humidity
+*   t_d           - derivative gain
+*   t_h           - current time hour
+*   t_i           - integral gain
+*   time_down     - daytime control start
+*   time_up       - night-time control start
+*   T_bot         - temperature (top of the greenhouse)
+*   temp_S        - temperature control input
+*   t_max         - maximum preferred temperature
+*   T_top         - temperature (bottom of the greenhouse)
+*   vent_dur      - ventilation duration
+*   vent_start    - ventilation period
+*   w_day         - daytime temperature setpoint
+*   z_r           - proportional gain
+
+### Output variables
+*   id            - identifier of the emerged e-mail
+
+### Local variables
+*   data          - e-mail body text
+*   data_C        - user e-mail credentials
+*   destin        - recipient's e-mail address
+*   fileID        - loaded file ID
+*   msg           - description of the sent data (e-mail message)
+*   password      - sender's password
+*   source        - sender's e-mail address
+*   spec          - e-mail send attempts
+*   subj          - type of the send data (e-mail subject)
+
+Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
