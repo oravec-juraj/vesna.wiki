@@ -20,26 +20,27 @@ All MATLAB scripts are revived to be transparent and more efficient. Controllers
 >      the function terminator.m. Turns off actuators in Vesna. This
 >      prevention of damage to the greenhouse must be done manually. !!!
 
-Vesna intelligent greenhouse control script. M-file provides comprehensive management of several measured [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#vesna_control) of the system, including diagnostics of problems, detection of emerging anomalies, or providing support to the user.
+Vesna intelligent greenhouse control script. M-file provides comprehensive management of several measured variables of the system, including diagnostics of problems, detection of emerging anomalies, or providing support to the user.
 
- Variables control in the code is decentralized. Each controlled variable (temperature, humidity, lighting), including door position detection and greenhouse ventilation, is based on external functions, creating individual control sections of Vesna. They download (measured) data from the Arduino API Cloud, where the values of control output are subsequently sent. In the event of a malfunction, the user is informed by e-mail, while programm tries to solve the emerged problem.
+Variables control in the code is decentralized. Each controlled [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#vesna_control) (temperature, humidity, lighting, soil humidity), including door position detection based on neural network model and greenhouse ventilation, is based on external functions, creating individual control sections of Vesna. They download (measured) data from the Arduino API Cloud, where the values of control output are subsequently sent. In the event of a malfunction, the user is informed by e-mail, while program tries to solve the emerged problem. A summary e-mail at the end of the day will provide the user with an overview of control settings during the day. Another option is to change the control from automatic to manual, when the user controls the measured quantities himself.
 ### List of used functions
-*   load_data         - load data from Arduino API Cloud - control inputs,
-                       control outputs, setpoints, limits...
-*   doorM             - detect the opening of the door - sends a command
-                       to turn off Vesna.
-*   lightM            - check whether sufficient lighting of the greenhouse
-                       is ensured depending on the day/night mode.
-*   heatM             - temperature control in the greenhouse using a PID
-                       controller.
-*   humidM            - humidity control in the greenhouse using an on/off
-                       controller.
-*   fanM              - temperature & ventilation control in the greenhouse
-                       using an on/off controller.
-*   send_data         - send data to Arduino API Cloud - control inputs,
-                       door position.
-*   anomalies         - detect the emergence of an unexpected situation -
-                       anomaly & inform the user.
+*   anomalies         - detects unexpected control behaviour (anomalies)
+                       and sends a signal to eliminate them
+*   doorM             - detects door position on Vesna. If they are open,
+                       sends a command to turn off the contol (set
+                       stand-by mode)
+*   fanM              - temperature & ventilation control (on/off
+                       controller)
+*   heatM             - temperature control (PID controller)
+*   humidM            - humidity control (on/off controller)
+*   irrigM            - irrigation control (on/off controller)
+*   lightM            - lighting control (on/off controller)
+*   load_data         - loads data from Arduino API Cloud
+*   send_data         - sends data to Arduino API Cloud
+*   smmr              - sends summarization data e-mail to user
+*   Vesna_init        - initialization basic variables
+
+***
 # VESNA_INIT
 File for initialization of basic variables in Vesna greenhouse control. Initialization file of Vesna includes [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#VESNA_INIT). M-file doesn't require any input parameters. Output parameters provide basic initialization (setup) of variables which entry control file even before control loop.
 
