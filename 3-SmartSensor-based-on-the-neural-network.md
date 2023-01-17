@@ -16,3 +16,7 @@ At this time is neural network made in Pyhton language and consecutive import to
 ***
 # SmartSensor.py
 Via file is imported predicting model from Python.
+
+***
+# NN_LOAD
+File for detecting a door position based on the neural network. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#nn_load) and a Python function that provides binary door position data (1 -> open, 0 -> closed) predicted by a change in humidity and temperature  values as an output parameter. It requires no input parameters.
