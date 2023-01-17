@@ -325,17 +325,18 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 # Reconnect
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#reconnect) of the script.
 ### Output variables
-   options       - settings to connect to the Arduino API Cloud.
-Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
+*   options       - settings to connect to the Arduino API Cloud
 
-###  Local variables
-*   id            - identifier of the error. Specifies the type of e-mail
-                   to send about the corresponding error.
-*   spec          - specifies to send an e-mail and display the error to
-                   the Command Window.
-*   response      - Arduino API Cloud response. It provides all
-                   the information about the connection to the server.
-*   access_token  - access token of the Arduino API Cloud connection.
+### Local variables
+*   access_token  - Arduino API Cloud connection access token
+*   client_id     - Arduino API Cloud ID
+*   client_secret - Arduino API Cloud secret
+*   data          - cloud connection credentials
+*   headerFields  - cloud connection headerfields
+*   id            - error identifier
+*   response      - Arduino API Cloud response
+*   spec          - e-mail send attempts
+*   url           - server URL address
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
