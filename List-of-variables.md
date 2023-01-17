@@ -224,15 +224,17 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 # Humidity
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#humidity) of the script.
 ###  Input variables
-*   h_max         - maximum preferred humidity
-*   h_min         - minimum preferred humidity
-*   HUM_bme       - humidity (BME680 sensor)
-*   HUM_dht       - humidity (DHT11 sensor)
-*   hum_on        - turn on the humidifier
-*   hum_off       - turn off the humidifier
+*   count         - Vesna control iteration period
+*   fan_off       - turn off the fan
+*   fan_on        - turn on the fan
+*   T_avg         - temperature mean value
+*   t_max         - maximum preferred temperature
+*   vent_duration - ventilation duration
+*   vent_start    - ventilation period 
 
 ###  Output variables
-*    u             - humidity control input
+*    countN        - 'count' variable update
+*   u             - fan control input
 
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
