@@ -120,6 +120,25 @@ Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-contro
 *   u_k1          - control input in k-1 period
 
 ***
+# Plant_set
+### Input variables
+*   id            - plant ID
+*   time_down     - daytime control start
+
+### Output variables
+*   hum_max       - maximum preferred humidity
+*   hum_min       - minimum preferred humidity
+*   time_up       - night-time control start
+*   t_max         - maximum preferred temperature
+*   w_day         - daytime temperature setpoint
+*   w_night       - night-time temperature setpoint
+
+***
+# Door
+input variables
+%   id            - plant ID
+%   time_down     - daytime control start
+***
 # Door
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2-Review-control-code#door) of the script.
 ### Input variables
