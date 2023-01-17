@@ -76,7 +76,7 @@ File for setting the control input of the PID controller. M-file consists of a f
 
 ***
 # Humidity
-File fanM is for cooling and ventilation of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#humidity) and a function that provides the value of the control input and the current value of the sampling period as output parameters. It requires a series of input parameters that are used to set an control input for fan. The system controller is two-position (on/off), based on maximum preferred temperature, respectively ventilation cycle.
+File fanM is for humidifying of the Vesna greenhouse. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#humidity) a function that provides the mean value of the humidity and the control input as output parameters. It requires a series of input parameters that are used to set a control input of humidity regulation. The system controller is two-position (on/off), based on the minimum and maximum preferred humidity.
 
 ***
 # Irrigation
