@@ -347,19 +347,14 @@ Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 # WRITE_DATA
 Back to [description](https://github.com/oravec-juraj/vesna/wiki/2.2-Arduino-API-Cloud#wite_data) of the script.
 ### Input variables
-*    pid           - identifier of the used device.
-
-*    id            - identifier of the device type.
-
-*    data          - control input data (structure type).
-
-*    error_key     - identifier of the error that occurred.
-
-*    options       - settings to connect to the Arduino API Cloud.
+*   data          - data value to send to Arduino API Cloud
+*   error_key     - identifier of the error type
+*   id            - identifier of the demanded device type
+*   options       - settings to connect to the Arduino API Cloud
+*   pid           - identifier of the demanded device
 
 ### Local variables
-*    spec          - specifies to send an e-mail and display the error to
-                   the Command Window.
+*   spec          - e-mail send attempts
 Back to [top](https://github.com/oravec-juraj/vesna/wiki/List-of-variables).
 
 ***
