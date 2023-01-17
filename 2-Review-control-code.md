@@ -106,3 +106,11 @@ File for assigning plant data from local dataset. M-file consists of [variables]
 ***
 # default.json
 File with default values of Eco greenhouse VESNA are loaded after crash.
+
+***
+# SMMR
+File for summarization of Vesna data for the last day. M-file consists of [variables](https://github.com/oravec-juraj/vesna/wiki/List-of-variables#smmr) and a function that provides the ID value, which indicates whethe summarization data was/wasn't already sent. It requires a series of input data for current Vesna status. Once the night-time control time occurs, a summarization mail is sent to the user.
+
+### List of used functions
+*   credentials2  - loads e-mail credentials
+*   errors        - checks the type of error that occurred
