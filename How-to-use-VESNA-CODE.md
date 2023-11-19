@@ -8,7 +8,9 @@ MATLAB R2023a or later.
 
 We strongly recommend installing VESNA using a [tbxManager](https://www.tbxmanager.com/) by typing:
 
-    tbxmanager install vesna
+```matlab
+tbxmanager install vesna
+```
 
 Otherwise, manually [download the latest release](https://github.com/oravec-juraj/vesna/releases) of the VESNA toolbox, unpack the package in the target directory, and set and save the corresponding path in MATLAB. 
 
@@ -16,13 +18,17 @@ Otherwise, manually [download the latest release](https://github.com/oravec-jura
 
 To update the VESNA toolbox call:
 
-`tbxmanager update vesna`
+```matlab
+tbxmanager update vesna
+```
 
 ###  Uninstall
 
 If you wish to uninstall VESNA toolbox call:
 
-`tbxmanager uninstall vesna`
+```matlab
+tbxmanager uninstall vesna
+```
 
 ## How to initialize a VESNA object 
 
