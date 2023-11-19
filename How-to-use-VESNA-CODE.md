@@ -98,9 +98,9 @@ data = MyVesna.download("temperature");
 T = data.temperature
 
 % How to download the current (last-known) value of the temperature and humidity
-data = MyVesna.download("gasses", "humidity");
-gCO2 = data.gasses
-h = data.humidity
+data = MyVesna.download("CO2", "humidity");
+gCO2 = data.CO2.value
+h = data.humidity.value
 
 % How to download the current (last-known) value of all available variables
 data = MyVesna.download();
@@ -108,24 +108,18 @@ data
 
 % How to download the sequence of the measured values of the temperature in the current day (up to 1000 samples) 
 sampleRate = 1; % each sample
-data = MyVesna.download(["temperature",sampleRate]);
-T = data.temperature
+data = MyVesna.download(["temperature"]);
+T = data.temperature.value
 
 % How to download the sequence of the measured values of the temperature in the current day (up to 1000 samples) 
 sampleRate = 1; % each sample
-data = MyVesna.download(["temperature",sampleRate,"2023-11-07T10:00:00Z", "2023-11-07T11:00:00Z"]);
-T = data.temperature
+data = MyVesna.download(["temperature",sampleRate,"2023-11-07 10:00:00", "2023-11-07 11:00:00"]);
+T_values = data.temperature.value
+T_time = data.temperature.time
 
-%% How to upload the required values of some parameters to the cloud
-% How to upload the required values for the fans
-MyVesna.upload("vents",74);
-
-% How to upload the required values for the fans and lighting
-MyVesna.upload("vents",74,"lighting",32);
-
-% Check all variables by loading their current values 
-data = MyVesna.download();
-data
+data = MyVesna.download(["light_intensity",sampleRate,"2023-11-07 09:00:00", "2023-11-07 11:00:00"]);
+L_value = data.light_intensity.value
+L_time = data.light_intensity.time
 ```
 
 returns the information:
@@ -179,11 +173,11 @@ T =
 To upload the required values for some parameters to the cloud use the method ``upload`` by calling:
 
 ```matlab
-% How to upload the required value for the fans
-MyVesna.upload("vents",74);
+% How to upload the required values for the fans
+MyVesna.upload("fans",74);
 
 % How to upload the required values for the fans and lighting
-MyVesna.upload("vents",74,"lighting",32);
+MyVesna.upload("fans",74,"lighting",32);
 
 % Check all variables by loading their current values 
 data = MyVesna.download();
