@@ -14,6 +14,15 @@ tbxmanager install vesna
 
 Otherwise, manually [download the latest release](https://github.com/oravec-juraj/vesna/releases) of the VESNA toolbox, unpack the package in the target directory, and set and save the corresponding path in MATLAB. 
 
+###  Configuration
+
+To enable connection with the remote cloud service, and to enable all the capabilities of VESNA toolbox, you need to setup the JSON-files:
+
+```matlab
+vesna_credentials.json 
+vesna_data_ids.json
+vesna_email.json 
+```
 ###  Updating
 
 To update the VESNA toolbox call:
