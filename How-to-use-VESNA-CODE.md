@@ -1,3 +1,29 @@
+## How to install the VESNA toolbox for MATLAB
+
+### Prerequisites
+
+MATLAB R2023a or later. 
+
+### Installation instructions
+
+We strongly recommend installing VESNA using a [tbxManager](https://www.tbxmanager.com/) by typing:
+
+    tbxmanager install vesna
+
+Otherwise, manually [download the latest release](https://github.com/oravec-juraj/vesna/releases) of the VESNA toolbox, unpack the package in the target directory, and set and save the corresponding path in MATLAB. 
+
+###  Updating
+
+To update the VESNA toolbox call:
+
+`tbxmanager update vesna`
+
+###  Uninstall
+
+If you wish to uninstall VESNA toolbox call:
+
+`tbxmanager uninstall vesna`
+
 ## How to initialize a VESNA object 
 
 Initialization of a VESNA object using the class constructor by calling:
