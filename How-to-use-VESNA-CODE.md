@@ -1,4 +1,4 @@
-## How to install the VESNA toolbox for MATLAB
+## How to install and maintain the VESNA toolbox for MATLAB
 
 ### Prerequisites
 
