@@ -61,6 +61,22 @@ Smart greenhouse VESNA (last update: Never)
      Connection established      [] 
 ```
 
+
+## How to check the list of available VESNA variables
+
+How to show the list of available VESNA variables:
+
+```matlab
+MyVesna.variables
+```
+
+How to get the list of available VESNA variables as a variable/cell-array:
+
+```matlab
+list_of_variables = MyVesna.variables
+```
+
+
 ## How to connect to the smart greenhouse VESNA device
 
 Connection to smart greenhouse VESNA device using the method ``connect`` by calling:
