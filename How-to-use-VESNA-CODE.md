@@ -219,7 +219,7 @@ data =
 ```
 
 
-## How to terminate/reset (clear) all values of the actuators
+## How to terminate/reset all values of the actuators
 To terminate/reset (clear) all values of the actuators on the cloud (set them to their default (zero) values) use the method ``terminator`` by calling:
 
 ```matlab
