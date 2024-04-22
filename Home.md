@@ -1,6 +1,6 @@
 # Welcome to the Vesna Wiki!
 
-[VESNA-CODE](https://github.com/oravec-juraj/vesna/wiki/How-to-use-VESNA-CODE)
+[ [VESNA-CODE](https://github.com/oravec-juraj/vesna/wiki/How-to-use-VESNA-CODE) ]
 
 ##  Smart Team Winter 2022/2023
 
