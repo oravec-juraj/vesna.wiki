@@ -219,6 +219,16 @@ data =
 ```
 
 
+## How to terminate/reset (clear) all values of the actuators
+To terminate/reset (clear) all values of the actuators on the cloud (set them to their default (zero) values) use the method ``terminator`` by calling:
+
+```matlab
+% How to use the terminator and show the output message on the screen:
+MyVesna.terminator
+
+% How to use the terminator and return an output flag variable/double:
+VesnaFlag = MyVesna.terminator
+```
 
 
 ## How to get the date and time of the last update of the vesna object to/from the cloud
