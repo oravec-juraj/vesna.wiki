@@ -220,7 +220,7 @@ data =
 
 
 ## How to terminate/reset all values of the actuators
-To terminate/reset (clear) all values of the actuators on the cloud (set them to their default (zero) values) use the method ``terminator`` by calling:
+To terminate/reset (clear) all values of the actuators on the cloud (set them to their default (reset) values) use the method ``terminator`` by calling:
 
 ```matlab
 % How to use the terminator and show the output message on the screen:
@@ -231,9 +231,9 @@ VesnaFlag = MyVesna.terminator
 ```
 
 
-## How to get the date and time of the last update of the vesna object to/from the cloud
+## How to get the date and time of the last update of the ``vesna`` object to/from the cloud
 
-Get the date and time of the last update of the vesna object to/from the cloud by calling:
+Get the date and time of the last update of the ``vesna`` object to/from the cloud by calling:
 
 ```matlab
 MyVesna.communication.lastUpdate
@@ -259,4 +259,10 @@ MyEmailSubject = "Notification from Smart Greenhouse VESNA";
 MyEmailBody = ['Temperature is ',num2str(MyVesna.data.temperature),' degrees.'];
 MyEmailBody = convertCharsToStrings(MyEmailBody);
 MyVesna.email(MyEmailSubject,MyEmailBody,"juraj.oravec@stuba.sk")
+```
+
+## How to show the current version of the VESNA_CODE
+
+```matlab
+MyVesnaVersion = MyVesna.version
 ```
