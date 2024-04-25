@@ -64,7 +64,9 @@ Smart greenhouse VESNA (last update: Never)
 
 ## How to check the list of available VESNA variables
 
-How to show the list of available VESNA variables:
+How to show the list of available VESNA variables filtered into the 2 groups:
+* ``actuators`` - read/write (editable) VESNA variables
+* ``measurements`` - read-only (non-editable) VESNA variables
 
 ```matlab
 MyVesna.variables
