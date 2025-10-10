@@ -263,7 +263,7 @@ MyEmailBody = convertCharsToStrings(MyEmailBody);
 MyVesna.email(MyEmailSubject,MyEmailBody,"juraj.oravec@stuba.sk")
 ```
 
-Note: VESNA does not need to be connected to the greenhouse device (enabled ``v.connect``) to use e-mail notifications. 
+Note: VESNA does not need to be connected to the greenhouse device (enabled ``MyVesna.connect``) to use e-mail notifications. 
 
 ## How to show the current version of the VESNA_CODE
 
