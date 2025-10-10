@@ -108,7 +108,7 @@ Smart greenhouse VESNA (last update: Never)
 
 ## How to download the values of the required parameters from the cloud
 
-To download the value of the required parameter from the cloud use the method ``download`` by calling:
+To download the value of the required parameter from the cloud, use the method ``download`` by calling:
 
 ```matlab
 % How to download the current (last-known) value of the temperature
@@ -262,6 +262,8 @@ MyEmailBody = ['Temperature is ',num2str(MyVesna.data.temperature),' degrees.'];
 MyEmailBody = convertCharsToStrings(MyEmailBody);
 MyVesna.email(MyEmailSubject,MyEmailBody,"juraj.oravec@stuba.sk")
 ```
+
+Note: VESNA does not need to be connected to the greenhouse device (enabled ``v.connect``) to use e-mail notifications. 
 
 ## How to show the current version of the VESNA_CODE
 
